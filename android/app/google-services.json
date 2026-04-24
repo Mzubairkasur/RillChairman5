@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1085754152012",
+    "project_id": "ckc-school-53a7a",
+    "storage_bucket": "ckc-school-53a7a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1085754152012:android:c6d8f46fa9d131d5ef90e9",
+        "android_client_info": {
+          "package_name": "com.ckcchairman"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBd3IZCyahMt8aFBtF_BiX5LI34t73CLvs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
